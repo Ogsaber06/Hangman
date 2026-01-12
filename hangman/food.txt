@@ -1,0 +1,174 @@
+biryani
+chicken biryani
+mutton biryani
+veg biryani
+pulao
+jeera rice
+dal tadka
+dal makhani
+rajma chawal
+chole chawal
+khichdi
+poha
+upma
+sabudana khichdi
+idli
+dosa
+uttapam
+vada
+sambar
+rasam
+appam
+puttu
+malabar parotta
+fish curry
+goan prawn curry
+chettinad chicken
+andhra chicken curry
+mangalore chicken ghee roast
+tandoori chicken
+butter chicken
+chicken tikka
+paneer tikka
+paneer butter masala
+palak paneer
+shahi paneer
+kadai paneer
+matar paneer
+aloo gobi
+bhindi masala
+baingan bharta
+lauki kofta
+methi malai matar
+malai kofta
+veg korma
+veg jalfrezi
+samosa
+kachori
+pani puri
+sev puri
+bhel puri
+ragda pattice
+pav bhaji
+vada pav
+misal pav
+dabeli
+puran poli
+modak
+sheera
+jalebi
+rabri
+kulfi
+falooda
+lassi
+masala chai
+filter coffee
+naan
+butter naan
+tandoori roti
+rumali roti
+lachha paratha
+aloo paratha
+gobi paratha
+methi paratha
+fried rice
+egg fried rice
+chicken fried rice
+schezwan fried rice
+vegetable fried rice
+chow mein
+hakka noodles
+schezwan noodles
+singapore noodles
+lo mein
+chop suey
+manchurian
+gobi manchurian
+veg manchurian
+chicken manchurian
+paneer manchurian
+chilli chicken
+chilli paneer
+chilli mushroom
+spring rolls
+dimsum
+steamed momos
+fried momos
+bao buns
+hot and sour soup
+sweet corn soup
+manchow soup
+tom yum soup
+wonton soup
+kung pao chicken
+honey chilli potato
+pizza
+pepperoni pizza
+margherita pizza
+hawaiian pizza
+burger
+cheeseburger
+hot dog
+sandwich
+club sandwich
+grilled cheese
+french fries
+onion rings
+nachos
+tacos
+burrito
+quesadilla
+enchiladas
+spaghetti
+lasagna
+carbonara
+fettuccine alfredo
+gnocchi
+risotto
+ravioli
+paella
+croissant
+bagel
+muffins
+cupcakes
+brownies
+cookies
+chocolate cake
+vanilla cake
+red velvet cake
+cheesecake
+ice cream
+donuts
+pancakes
+waffles
+crepes
+apple pie
+pumpkin pie
+pecan pie
+key lime pie
+falafel
+hummus
+shawarma
+kebab
+baklava
+pita bread
+sushi
+ramen
+tempura
+tonkatsu
+teriyaki chicken
+yakitori
+miso soup
+udon noodles
+takoyaki
+thai green curry
+thai red curry
+pad thai
+massaman curry
+satay
+pho
+dim sum
+bibimbap
+kimchi
+bulgogi
+kimbap

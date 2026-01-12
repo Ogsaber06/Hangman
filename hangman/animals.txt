@@ -1,0 +1,240 @@
+tiger
+lion
+leopard
+elephant
+indian bison
+gaur
+nilgai
+blackbuck
+chinkara
+sambar deer
+barasingha
+chital
+sloth bear
+himalayan black bear
+wild boar
+red panda
+snow leopard
+asiatic lion
+indian wolf
+dhole
+golden jackal
+striped hyena
+indian pangolin
+indian hare
+indian flying fox
+great indian bustard
+indian peafowl
+indian cobra
+king cobra
+rat snake
+indian rock python
+gharial
+mugger crocodile
+saltwater crocodile
+olive ridley turtle
+green sea turtle
+indian star tortoise
+indian bullfrog
+indian tree frog
+indian skimmer
+rose-ringed parakeet
+alexandrine parakeet
+indian myna
+house crow
+jungle crow
+indian robin
+oriental magpie robin
+indian roller
+indian pond heron
+painted stork
+sarus crane
+black-headed ibis
+openbill stork
+spot-billed duck
+bar-headed goose
+greater flamingo
+lesser flamingo
+purple swamphen
+jungle babbler
+red-vented bulbul
+red-whiskered bulbul
+indian koel
+indian cuckoo
+malabar hornbill
+great hornbill
+pied hornbill
+indian pitta
+common kingfisher
+white-throated kingfisher
+pied kingfisher
+indian grey hornbill
+house sparrow
+indian house gecko
+monitor lizard
+garden lizard
+chameleon
+indian skink
+indian scops owl
+barn owl
+brown fish owl
+indian eagle owl
+shikra
+black kite
+brahminy kite
+crested serpent eagle
+changeable hawk-eagle
+indian vulture
+egyptian vulture
+himalayan griffon
+river dolphin
+gangetic dolphin
+indian porcupine
+indian mongoose
+small indian civet
+large indian civet
+indian leopard cat
+jungle cat
+fishing cat
+caracal
+clouded leopard
+sun bear
+indian pangolin
+indian hedgehog
+hoolock gibbon
+rhesus macaque
+bonnet macaque
+hanuman langur
+capped langur
+golden langur
+lion-tailed macaque
+assam macaque
+slow loris
+indian starling
+rosy starling
+black drongo
+ashy drongo
+indian paradise flycatcher
+black-rumped flameback
+white-naped woodpecker
+common tailorbird
+baya weaver
+indian silverbill
+munia
+indian oriole
+eurasian golden oriole
+hoopoe
+indian nightjar
+greater coucal
+indian swiftlet
+house swift
+indian swallow
+palm swift
+ruddy mongoose
+indian gerbil
+indian desert fox
+red fox
+himalayan marmot
+yak
+wild water buffalo
+one-horned rhinoceros
+asiatic wild ass
+indian camel
+polar bear
+grizzly bear
+brown bear
+giant panda
+koala
+kangaroo
+wallaby
+emu
+ostrich
+penguin
+seal
+sea lion
+walrus
+orca
+blue whale
+humpback whale
+shark
+stingray
+seahorse
+octopus
+squid
+lobster
+crab
+jellyfish
+starfish
+komodo dragon
+iguana
+anaconda
+boa constrictor
+tarantula
+scorpion
+antelope
+giraffe
+zebra
+hippopotamus
+wildebeest
+okapi
+armadillo
+platypus
+echidna
+sloth
+capybara
+beaver
+otter
+lynx
+cougar
+jaguar
+puma
+coyote
+moose
+reindeer
+elk
+caribou
+lemming
+prairie dog
+opossum
+skunk
+raccoon
+badger
+ferret
+hamster
+guinea pig
+parrot
+macaw
+cockatoo
+toucan
+albatross
+falcon
+eagle
+hawk
+dove
+pigeon
+canary
+finch
+sparrowhawk
+swallow
+swift
+loon
+hermit crab
+coral
+butterfly
+dragonfly
+grasshopper
+praying mantis
+ladybug
+firefly
+bee
+honeybee
+hornet
+wasp
+ant
+termite
+earthworm
+snail
+slug
+clam
+mussel
+oyster

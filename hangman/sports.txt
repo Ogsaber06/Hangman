@@ -1,0 +1,61 @@
+cricket
+football
+soccer
+basketball
+tennis
+badminton
+table tennis
+hockey
+ice hockey
+field hockey
+rugby
+american football
+baseball
+softball
+golf
+swimming
+diving
+surfing
+water polo
+sailing
+rowing
+kayaking
+canoeing
+skiing
+snowboarding
+skating
+figure skating
+speed skating
+boxing
+kickboxing
+mma
+wrestling
+judo
+karate
+taekwondo
+kung fu
+archery
+shooting
+fencing
+weightlifting
+powerlifting
+crossfit
+triathlon
+decathlon
+heptathlon
+marathon
+sprint
+relay race
+long jump
+high jump
+pole vault
+shot put
+discus throw
+javelin throw
+hammer throw
+cycling
+mountain biking
+bmx
+road cycling
+track cycling
+motocross
